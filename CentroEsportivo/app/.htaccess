@@ -1,0 +1,5 @@
+# PROIBIÇÃO DE LISTAGEM
+# Impede que, se alguém acessar "meusite.com/app/", o navegador mostre
+# uma lista com todos os seus arquivos PHP. Mostra "Forbidden" (Proibido).
+
+Options -Indexes

@@ -1,0 +1,15 @@
+RewriteEngine On
+
+# 1. SEGURANÇA E FILTRO
+# Se o usuário digitou o endereço de um arquivo (!-f) que REALMENTE existe (ex: style.css),
+# ou um diretório (!-d) que existe, o servidor entrega o arquivo direto e para por aqui.
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# 2. REDIRECIONAMENTO
+# Se não for arquivo real, pega TUDO o que foi digitado ^(.*)$
+# E joga para o index.php, guardando o caminho na variável 'url'.
+# Ex: usuario/editar vira index.php?url=usuario/editar
+
+RewriteRule ^(.*)$ index.php?url=$1 [L,QSA]

@@ -1,0 +1,8 @@
+{
+    "require": {
+        "mpdf/mpdf": "^8.1",
+        "google/apiclient": "^2.18",
+        "mercadopago/dx-php": "^3.7",
+        "phpmailer/phpmailer": "^7.0"
+    }
+}
